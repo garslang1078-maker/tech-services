@@ -49,7 +49,29 @@ if (projectForm) {
                 ]);
 
             if (error) throw error;
+const { error: emailError } = await sb.functions.invoke(
+    "send-inquiry-email",
+    {
+        body: {
+            name: name,
+            email: email,
+            phone: phone || "",
+            service: service,
+            message: message
+        }
+    }
+);
 
+if (emailError) {
+    console.error("Email notification error:", emailError);
+
+    formStatus.style.color = "#39ff14";
+    formStatus.textContent =
+        "Inquiry submitted, but email notification failed.";
+
+    projectForm.reset();
+    return;
+}
             formStatus.style.color = "#39ff14";
             formStatus.textContent =
                 "Your inquiry has been submitted successfully! We will contact you soon.";
