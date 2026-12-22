@@ -50,7 +50,7 @@ if (projectForm) {
 
             if (error) throw error;
 const { error: emailError } = await sb.functions.invoke(
-    "send-inquiry-email",
+    "hypesend-inquiry-emailr-worker",
     {
         body: {
             name: name,
