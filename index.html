@@ -1,0 +1,183 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Tech Services | Software Development</title>
+
+    <meta name="description"
+          content="Tech Services offers web, software, mobile app and database development.">
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.58.0/dist/umd/supabase.js"></script>
+    <script src="config.js"></script>
+    <script src="js/common.js" defer></script>
+    <script src="js/home.js" defer></script>
+    <script src="js/public-data.js" defer></script>
+</head>
+
+<body>
+
+<header class="site-header">
+    <div class="nav-container">
+        <a href="index.html" class="brand">TECH SERVICES</a>
+
+        <nav class="main-nav">
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="#services">Services</a>
+            <a href="solutions.html">Solutions</a>
+            <a href="page.html?t=portfolio">Portfolio</a>
+            <a href="technologies.html">Technologies</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+
+        <a href="contact.html" class="nav-cta">Get Started</a>
+    </div>
+</header>
+
+<main>
+
+    <!-- HERO -->
+    <section class="dark hero">
+        <div class="wrap split">
+            <div>
+                <p class="eyebrow">Tech Services</p>
+                <h1>Digital Solutions for Your Business</h1>
+
+                <p style="font-size:1.15rem;max-width:34em;margin:24px 0">
+                    We design and develop websites, software,
+                    mobile applications and database solutions
+                    for your business.
+                </p>
+
+                <a class="btn" href="page.html?t=portfolio">
+                    Explore Portfolio
+                </a>
+
+                <a class="btn ghost" href="contact.html">
+                    Start a Project
+                </a>
+            </div>
+
+            <div class="vis" aria-hidden="true">
+                <div class="bars">
+                    <i style="--h:35%"></i>
+                    <i style="--h:55%"></i>
+                    <i style="--h:45%"></i>
+                    <i style="--h:70%"></i>
+                    <i style="--h:62%"></i>
+                    <i style="--h:85%"></i>
+                    <i style="--h:96%"></i>
+                </div>
+                <b style="width:80%"></b>
+                <b style="width:62%"></b>
+                <b style="width:72%"></b>
+            </div>
+        </div>
+    </section>
+
+    <div class="wrap" id="logos"></div>
+
+    <!-- ABOUT -->
+    <section class="wrap rv">
+        <p class="eyebrow">About Us</p>
+        <h2>Welcome to Tech Services</h2>
+
+        <p style="max-width:40em;font-size:1.1rem">
+            Tech Services is a software development business
+            founded by Arslan Bari. Our goal is to create
+            modern, user-friendly and practical digital
+            solutions for businesses and individuals.
+        </p>
+
+        <a href="about.html">More About Us</a>
+    </section>
+
+    <!-- DYNAMIC SERVICES -->
+    <section class="wrap rv" id="services">
+        <p class="eyebrow">Our Services</p>
+        <h2>What We Offer</h2>
+
+        <div class="rows" id="services-container">
+            <p>Loading services...</p>
+        </div>
+    </section>
+
+    <!-- PORTFOLIO -->
+    <section class="alt" id="pw" hidden>
+        <div class="wrap">
+            <p class="eyebrow">Portfolio</p>
+            <h2>Selected Projects</h2>
+            <div class="proj" id="projects"></div>
+        </div>
+    </section>
+
+    <!-- DYNAMIC TECHNOLOGIES -->
+    <section class="wrap rv" id="technologies">
+        <p class="eyebrow">Our Stack</p>
+        <h2>Technologies</h2>
+
+        <ul class="tech" id="technologies-container">
+            <li>Loading technologies...</li>
+        </ul>
+
+        <a href="technologies.html">Explore Technologies</a>
+    </section>
+
+    <!-- PROCESS -->
+    <section class="alt rv">
+        <div class="wrap">
+            <p class="eyebrow">Our Process</p>
+            <h2>How We Work</h2>
+
+            <div class="steps">
+                <div><span>01</span><h3>Requirements</h3>Understand your project.</div>
+                <div><span>02</span><h3>Planning</h3>Define the project scope.</div>
+                <div><span>03</span><h3>Design</h3>Create the user interface.</div>
+                <div><span>04</span><h3>Development</h3>Build the solution.</div>
+                <div><span>05</span><h3>Testing</h3>Check functionality.</div>
+                <div><span>06</span><h3>Delivery</h3>Launch the project.</div>
+                <div><span>07</span><h3>Support</h3>Provide maintenance.</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- WHY CHOOSE US -->
+    <section class="wrap rv">
+        <h2>Why Choose Tech Services?</h2>
+
+        <div class="rows">
+            <div>
+                <h3>Custom Solutions</h3>
+                <p>Development based on your requirements.</p>
+            </div>
+            <div>
+                <h3>Clear Communication</h3>
+                <p>Discuss your project directly with us.</p>
+            </div>
+            <div>
+                <h3>Project Support</h3>
+                <p>Maintenance and improvements after delivery.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT CTA -->
+    <section class="dark">
+        <div class="wrap">
+            <h2>Have a Project in Mind?</h2>
+            <p>Contact Tech Services to discuss your idea.</p>
+
+            <a class="btn" href="contact.html">Contact Us</a>
+            <a class="btn ghost" href="mailto:garslang1078@gmail.com">Email Us</a>
+        </div>
+    </section>
+
+</main>
+
+</body>
+</html>

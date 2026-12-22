@@ -1,0 +1,60 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Login | Tech Services</title>
+
+    <link rel="stylesheet" href="css/admin-login.css">
+</head>
+<body>
+
+    <div class="login-container">
+        <div class="login-box">
+
+            <div class="logo">TS</div>
+
+            <h1>Tech Services</h1>
+            <p class="subtitle">Admin Dashboard Login</p>
+
+            <form id="login-form">
+
+                <label for="email">Email Address</label>
+                <input
+                    type="email"
+                    id="email"
+                    placeholder="Enter admin email"
+                    autocomplete="username"
+                    required
+                >
+
+                <label for="password">Password</label>
+                <input
+                    type="password"
+                    id="password"
+                    placeholder="Enter password"
+                    autocomplete="current-password"
+                    required
+                >
+
+                <button type="submit" id="login-btn">
+                    Login to Dashboard
+                </button>
+
+                <p id="login-message" role="status"></p>
+
+            </form>
+
+            <a href="index.html" class="back-link">
+                ← Back to Website
+            </a>
+
+        </div>
+    </div>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="config.js"></script>
+<script src="js/common.js"></script>
+<script src="js/admin-login.js"></script>
+</body>
+</html>

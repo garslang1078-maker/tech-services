@@ -1,0 +1,50 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Admin Dashboard | Tech Services</title>
+
+    <link rel="stylesheet" href="css/admin.css">
+
+    <script defer src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.58.0/dist/umd/supabase.js"></script>
+    <script defer src="config.js"></script>
+    <script defer src="js/admin.js"></script>
+</head>
+<body>
+
+    <aside class="sidebar">
+        <h2>Tech Services</h2>
+        <p>Admin Panel</p>
+
+        <nav>
+            <button data-page="dashboard">Dashboard</button>
+            <button data-page="services">Services</button>
+            <button data-page="solutions">Solutions</button>
+            <button data-page="technologies">Technologies</button>
+            <button data-page="company">Company Info</button>
+        </nav>
+
+        <a href="index.html">View Website</a>
+
+        <button id="logout-btn" class="admin-btn danger">
+            Logout
+        </button>
+    </aside>
+
+    <main class="main-content">
+        <header>
+            <h1 id="page-title">Dashboard</h1>
+        </header>
+
+        <p id="admin-message" role="status"></p>
+
+        <section id="admin-content">
+            Loading Admin Panel...
+        </section>
+    </main>
+
+</body>
+</html>

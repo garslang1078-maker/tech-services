@@ -1,0 +1,129 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #080d0a;
+    color: #ffffff;
+    min-height: 100vh;
+}
+
+.login-container {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.login-box {
+    width: 100%;
+    max-width: 420px;
+    padding: 40px 35px;
+    background: #111a14;
+    border: 1px solid #263d2b;
+    border-radius: 15px;
+    box-shadow: 0 0 30px rgba(57, 255, 20, 0.08);
+}
+
+.logo {
+    width: 65px;
+    height: 65px;
+    margin: 0 auto 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #39ff14;
+    color: #080d0a;
+    border-radius: 14px;
+    font-size: 25px;
+    font-weight: bold;
+}
+
+h1 {
+    text-align: center;
+    font-size: 27px;
+    margin-bottom: 8px;
+}
+
+.subtitle {
+    text-align: center;
+    color: #9ca99f;
+    margin-bottom: 30px;
+}
+
+label {
+    display: block;
+    margin-bottom: 9px;
+    color: #dce8df;
+    font-size: 14px;
+}
+
+input {
+    width: 100%;
+    padding: 14px;
+    margin-bottom: 22px;
+    background: #080d0a;
+    border: 1px solid #354b3a;
+    border-radius: 7px;
+    color: white;
+    font-size: 15px;
+    outline: none;
+}
+
+input:focus {
+    border-color: #39ff14;
+    box-shadow: 0 0 8px rgba(57, 255, 20, 0.15);
+}
+
+button {
+    width: 100%;
+    padding: 14px;
+    background: #39ff14;
+    color: #080d0a;
+    border: none;
+    border-radius: 7px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #2bd10c;
+    transform: translateY(-2px);
+}
+
+#login-message {
+    margin-top: 15px;
+    text-align: center;
+    font-size: 14px;
+    color: #ff7777;
+}
+
+.back-link {
+    display: block;
+    margin-top: 25px;
+    text-align: center;
+    color: #39ff14;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.back-link:hover {
+    text-decoration: underline;
+}
+
+@media (max-width: 480px) {
+    .login-box {
+        padding: 30px 22px;
+    }
+
+    h1 {
+        font-size: 23px;
+    }
+}
