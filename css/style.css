@@ -354,3 +354,31 @@ body, .alt { background-image: none; animation: none; }
         transition: none !important;
     }
 }
+/* ========== DOTS ========== */
+
+/* White and light areas */
+body, .alt {
+    background-image: radial-gradient(rgba(37, 201, 0, 0.22) 1.5px, transparent 2px);
+    background-size: 34px 34px;
+    animation: lightDots 7s linear infinite;
+}
+@keyframes lightDots {
+    to { background-position: 34px 34px; }
+}
+
+/* Hero: dots over flowing colors */
+.hero {
+    background-image:
+        radial-gradient(rgba(255, 255, 255, 0.25) 1.5px, transparent 2px),
+        linear-gradient(120deg, #0b1120, #172554, #064e3b, #312e81, #0b1120);
+    background-size: 30px 30px, 300% 300%;
+    animation: heroDots 12s linear infinite alternate;
+}
+@keyframes heroDots {
+    from { background-position: 0 0, 0% 50%; }
+    to { background-position: 120px 120px, 100% 50%; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    body, .alt, .hero { animation: none !important; }
+}
