@@ -211,3 +211,76 @@ input:focus, select:focus, textarea:focus { box-shadow:0 0 0 5px rgba(57,255,20,
     html { scroll-behavior:auto; }
     *, *::before, *::after { animation:none !important; transition:none !important; }
 }
+/* ========== CENTER SECTION ANIMATIONS ========== */
+
+/* Moving dots on white and light areas */
+body,
+.alt {
+    background-image: radial-gradient(rgba(37, 201, 0, 0.22) 1.5px, transparent 2px);
+    background-size: 34px 34px;
+    animation: centerDots 7s linear infinite;
+}
+
+@keyframes centerDots {
+    to { background-position: 34px 34px; }
+}
+
+/* Moving line under section headings */
+main h2::after,
+section h2::after {
+    content: "";
+    display: block;
+    width: 70px;
+    height: 4px;
+    margin-top: 10px;
+    border-radius: 4px;
+    background: linear-gradient(90deg, #39ff14, #38bdf8, #39ff14);
+    background-size: 200% 100%;
+    animation: lineMove 2s linear infinite;
+}
+
+@keyframes lineMove {
+    to { background-position: -200% 0; }
+}
+
+/* Floating technology tags */
+.tech li {
+    animation: tagFloat 3s ease-in-out infinite;
+}
+
+.tech li:nth-child(2n) { animation-delay: -1s; }
+.tech li:nth-child(3n) { animation-delay: -2s; }
+
+@keyframes tagFloat {
+    50% { transform: translateY(-6px); }
+}
+
+/* Pulsing number boxes */
+.steps span {
+    animation: numberPulse 2s ease-out infinite;
+}
+
+@keyframes numberPulse {
+    from { box-shadow: 0 0 0 0 rgba(57, 255, 20, 0.55); }
+    to { box-shadow: 0 0 0 12px rgba(57, 255, 20, 0); }
+}
+
+/* Reveal on scroll (supported browsers only) */
+@supports (animation-timeline: view()) {
+    main h2, section h2, .rows, .steps, .proj, .tech, form {
+        animation: centerReveal linear both;
+        animation-timeline: view();
+        animation-range: entry 0px entry 220px;
+    }
+}
+
+@keyframes centerReveal {
+    from { opacity: 0; translate: 0 45px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after {
+        animation: none !important;
+        transition: none !important;
+    }
+}
