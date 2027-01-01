@@ -237,4 +237,74 @@ nav button:active, .sidebar a:active, .admin-btn:active, .card:active {
         animation: none !important;
         transition: none !important;
     }
+}/* ========== ADMIN PREMIUM THEME ========== */
+
+/* Sidebar: flowing colors with golden dots */
+.sidebar {
+    background-color: #111827;
+    background-image:
+        radial-gradient(rgba(251,191,36,0.28) 1.5px, transparent 2px),
+        linear-gradient(160deg, #0f0a1f, #312e81, #581c87, #0f0a1f);
+    background-size: 26px 26px, 300% 300%;
+    animation: adminSide 12s linear infinite alternate;
+}
+@keyframes adminSide {
+    from { background-position: 0 0, 0% 0%; }
+    to { background-position: 104px 104px, 100% 100%; }
+}
+
+/* Main area: soft moving dots */
+.main-content {
+    background-image: radial-gradient(rgba(124,58,237,0.18) 1.5px, transparent 2px);
+    background-size: 32px 32px;
+    animation: adminDots 8s linear infinite;
+}
+@keyframes adminDots { to { background-position: 32px 32px; } }
+
+/* Shining headings */
+.sidebar h2, .main-content h1, .main-content h2 {
+    background-image: linear-gradient(90deg, #7c3aed, #d97706, #db2777, #7c3aed);
+    background-size: 300% 100%;
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+    animation: adminShine 6s linear infinite;
+}
+.sidebar h2 {
+    background-image: linear-gradient(90deg, #ffffff, #fbbf24, #c4b5fd, #ffffff);
+}
+@keyframes adminShine { to { background-position: -300% 0; } }
+
+/* Active menu button */
+nav button.active {
+    background: linear-gradient(90deg, #7c3aed, #db2777, #d97706, #7c3aed);
+    background-size: 300% 100%;
+    animation: adminShine 5s linear infinite;
+}
+nav button:not(.active):hover { background: rgba(124,58,237,0.45); }
+
+/* Cards: rotating border on hover or tap */
+@property --angle {
+    syntax: "<angle>";
+    initial-value: 0deg;
+    inherits: false;
+}
+.card { border: 2px solid transparent; }
+.card:hover, .card:active {
+    background:
+        linear-gradient(#ffffff, #ffffff) padding-box,
+        conic-gradient(from var(--angle), #7c3aed, #db2777, #fbbf24, #7c3aed) border-box;
+    box-shadow: 0 18px 38px rgba(124,58,237,0.25);
+    animation: rise 0.5s ease backwards, adminSpin 2.5s linear infinite;
+}
+@keyframes adminSpin { to { --angle: 360deg; } }
+
+.card strong { color: #7c3aed; }
+.admin-btn:not(.secondary):not(.danger) { background-color: #7c3aed; }
+
+@media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after {
+        animation: none !important;
+        transition: none !important;
+    }
 }
