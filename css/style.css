@@ -284,3 +284,73 @@ section h2::after {
         transition: none !important;
     }
 }
+/* ========== PREMIUM ANIMATIONS ========== */
+
+/* Remove dots */
+body, .alt { background-image: none; animation: none; }
+
+/* Hero: flowing colors */
+.hero {
+    background: linear-gradient(120deg, #0b1120, #172554, #064e3b, #312e81, #0b1120);
+    background-size: 300% 300%;
+    animation: aurora 12s ease infinite alternate;
+}
+@keyframes aurora {
+    from { background-position: 0% 50%; }
+    to { background-position: 100% 50%; }
+}
+
+/* Shining headings */
+.hero h1, main h2, section h2 {
+    background-image: linear-gradient(90deg, #0f172a, #0284c7, #15803d, #0f172a);
+    background-size: 300% 100%;
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+    animation: textFlow 6s linear infinite;
+}
+.hero h1, .dark h2, .hero h2 {
+    background-image: linear-gradient(90deg, #ffffff, #38bdf8, #39ff14, #ffffff);
+}
+@keyframes textFlow {
+    to { background-position: -300% 0; }
+}
+
+/* Cards: 3D lift with rotating neon border */
+@property --angle {
+    syntax: "<angle>";
+    initial-value: 0deg;
+    inherits: false;
+}
+.rows > div:hover, .steps > div:hover, .proj > div:hover,
+.rows > div:active, .steps > div:active, .proj > div:active {
+    border: 2px solid transparent;
+    background:
+        linear-gradient(#ffffff, #ffffff) padding-box,
+        conic-gradient(from var(--angle), #39ff14, #38bdf8, #818cf8, #39ff14) border-box;
+    transform: perspective(900px) rotateX(5deg) translateY(-10px);
+    box-shadow: 0 22px 45px rgba(56, 189, 248, 0.25);
+    animation: spin 2.5s linear infinite;
+}
+@keyframes spin {
+    to { --angle: 360deg; }
+}
+
+/* Glowing main menu button */
+.nav-cta { animation: ctaGlow 2s ease-in-out infinite; }
+@keyframes ctaGlow {
+    50% { box-shadow: 0 0 22px rgba(57, 255, 20, 0.75); }
+}
+
+/* Graph box glow */
+.vis { animation: float 6s ease-in-out infinite, visGlow 4s ease-in-out infinite; }
+@keyframes visGlow {
+    50% { box-shadow: 0 0 45px rgba(56, 189, 248, 0.4); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after {
+        animation: none !important;
+        transition: none !important;
+    }
+}
